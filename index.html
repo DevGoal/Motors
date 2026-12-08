@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr-CI">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b18">
+  <meta name="description" content="Motors CI — pièces détachées auto. Parcourez le catalogue et commandez directement sur WhatsApp.">
+  <title>Motors CI — Pièces détachées auto</title>
+  <link rel="stylesheet" href="MC.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#catalogue">Aller au catalogue</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#accueil" aria-label="Motors CI, accueil">
+        <span class="brand-mark" aria-hidden="true">MC</span>
+        <span class="brand-name">Motors <strong>CI</strong></span>
+      </a>
+
+      <a class="header-link" href="#catalogue">Voir les pièces <span aria-hidden="true">↘</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> MOTORS CI · PIÈCES AUTO</p>
+        <h1 id="hero-title">Pièces détachées auto, commandez sur WhatsApp</h1>
+        <p class="hero-description">Parcourez le catalogue, trouvez la pièce qu’il vous faut et envoyez votre demande directement sur WhatsApp.</p>
+        <a class="primary-link" href="#catalogue">Voir le catalogue <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://i.postimg.cc/xjxtdhgN/IMG-20260817-WA0000.jpg" alt="Garage rempli de pièces détachées auto, avec une Kia blanche au capot ouvert" width="1012" height="1280" fetchpriority="high">
+        <figcaption><span>Motors CI</span><span>Pièces & mécanique</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="catalogue-section" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-heading">
+        <p class="eyebrow">CATALOGUE</p>
+        <h2 id="catalogue-title">Choisissez votre pièce</h2>
+        <p class="section-description">Recherchez par nom ou référence, puis combinez les filtres de catégorie et de marque.</p>
+      </div>
+
+      <form class="filters" id="filters" role="search" autocomplete="off">
+        <label class="filter-field search-field" for="search-input">
+          <span>Recherche</span>
+          <input id="search-input" name="search" type="search" placeholder="Nom, marque ou référence" autocomplete="off">
+        </label>
+        <label class="filter-field" for="category-filter">
+          <span>Catégorie</span>
+          <select id="category-filter" name="category">
+            <option value="">Catégories</option>
+          </select>
+        </label>
+        <label class="filter-field" for="brand-filter">
+          <span>Marque</span>
+          <select id="brand-filter" name="brand">
+            <option value="">Marques</option>
+          </select>
+        </label>
+        <button class="reset-button" id="reset-filters" type="reset">Effacer les filtres</button>
+      </form>
+
+      <p class="filter-feedback" id="filter-feedback" aria-live="polite" hidden></p>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>Aucune pièce ne correspond à votre recherche.</p>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">MOTORS CI 2026</p>
+        
+        <h2 id="contact-title">Une pièce vous intéresse&nbsp;?</h2>
+        <p>Ouvrez sa fiche dans le catalogue et envoyez votre demande de commande directement sur WhatsApp.</p>
+      </div>
+      <a class="contact-link" href="#catalogue">Parcourir le catalogue <span aria-hidden="true">↗</span></a>
+    </section>
+    <p class="config-notice" id="config-notice" role="status" aria-live="polite" hidden></p>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#accueil">Motors <strong>CI</strong></a>
+    <span>© copyright tout droits reservés</span>
+  </footer>
+  <script src="MC.js" defer></script>
+</body>
+</html>
